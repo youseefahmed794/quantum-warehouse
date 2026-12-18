@@ -1,0 +1,537 @@
+{
+  "open_aisles": {
+    "jobs": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "costs": [
+      [
+        5,
+        13,
+        9,
+        7,
+        15,
+        21
+      ],
+      [
+        13,
+        5,
+        13,
+        19,
+        11,
+        9
+      ]
+    ],
+    "assignments": 64,
+    "optimal_cost": 25,
+    "optimum_count": 1,
+    "exact_example": {
+      "A": [
+        "1",
+        "3",
+        "4"
+      ],
+      "B": [
+        "2",
+        "5",
+        "6"
+      ]
+    },
+    "greedy_cost": 25,
+    "uniform": {
+      "expected_cost": 46.6875,
+      "single_shot_optimal_probability": 0.015625,
+      "trials_hitting_optimum": 12,
+      "mean_best_cost": 26.3,
+      "best_cost_by_seed": [
+        25,
+        25,
+        25,
+        27,
+        27,
+        25,
+        25,
+        25,
+        33,
+        27,
+        27,
+        25,
+        27,
+        25,
+        27,
+        31,
+        25,
+        25,
+        25,
+        25
+      ]
+    },
+    "qaoa": {
+      "expected_cost": 36.452260238908615,
+      "single_shot_optimal_probability": 0.32396453434001726,
+      "trials_hitting_optimum": 20,
+      "mean_best_cost": 25.0,
+      "best_cost_by_seed": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ]
+    },
+    "theta": {
+      "gamma": 20.420352248333653,
+      "beta": 0.7853981633974483
+    },
+    "shots_per_trial": 64,
+    "seeds": 20,
+    "circuit_evaluations": 441
+  },
+  "split_with_crossing": {
+    "jobs": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "costs": [
+      [
+        5,
+        21,
+        5,
+        21,
+        9,
+        21
+      ],
+      [
+        21,
+        5,
+        21,
+        5,
+        21,
+        9
+      ]
+    ],
+    "assignments": 64,
+    "optimal_cost": 19,
+    "optimum_count": 1,
+    "exact_example": {
+      "A": [
+        "1",
+        "3",
+        "5"
+      ],
+      "B": [
+        "2",
+        "4",
+        "6"
+      ]
+    },
+    "greedy_cost": 19,
+    "uniform": {
+      "expected_cost": 54.0625,
+      "single_shot_optimal_probability": 0.015625,
+      "trials_hitting_optimum": 16,
+      "mean_best_cost": 21.8,
+      "best_cost_by_seed": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        35,
+        19,
+        19,
+        19,
+        31,
+        19,
+        19,
+        19,
+        35,
+        19,
+        31,
+        19,
+        19,
+        19,
+        19
+      ]
+    },
+    "qaoa": {
+      "expected_cost": 22.380803481140152,
+      "single_shot_optimal_probability": 0.8532292435069665,
+      "trials_hitting_optimum": 20,
+      "mean_best_cost": 19.0,
+      "best_cost_by_seed": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19
+      ]
+    },
+    "theta": {
+      "gamma": 18.84955592153876,
+      "beta": 0.7853981633974483
+    },
+    "shots_per_trial": 64,
+    "seeds": 20,
+    "circuit_evaluations": 441
+  },
+  "clustered_left": {
+    "jobs": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "costs": [
+      [
+        3,
+        5,
+        3,
+        5,
+        7,
+        9
+      ],
+      [
+        15,
+        13,
+        19,
+        17,
+        19,
+        21
+      ]
+    ],
+    "assignments": 64,
+    "optimal_cost": 23,
+    "optimum_count": 1,
+    "exact_example": {
+      "A": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "B": [
+        "6"
+      ]
+    },
+    "greedy_cost": 27,
+    "uniform": {
+      "expected_cost": 53.375,
+      "single_shot_optimal_probability": 0.015625,
+      "trials_hitting_optimum": 16,
+      "mean_best_cost": 23.6,
+      "best_cost_by_seed": [
+        23,
+        23,
+        23,
+        23,
+        23,
+        27,
+        23,
+        23,
+        23,
+        23,
+        27,
+        23,
+        23,
+        25,
+        23,
+        23,
+        23,
+        23,
+        25,
+        23
+      ]
+    },
+    "qaoa": {
+      "expected_cost": 29.682352107243865,
+      "single_shot_optimal_probability": 0.09874709808191967,
+      "trials_hitting_optimum": 20,
+      "mean_best_cost": 23.0,
+      "best_cost_by_seed": [
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23
+      ]
+    },
+    "theta": {
+      "gamma": 7.853981633974483,
+      "beta": 2.670353755551324
+    },
+    "shots_per_trial": 64,
+    "seeds": 20,
+    "circuit_evaluations": 441
+  },
+  "detour_corridor": {
+    "jobs": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "costs": [
+      [
+        21,
+        25,
+        5,
+        7,
+        9,
+        11
+      ],
+      [
+        9,
+        5,
+        25,
+        23,
+        21,
+        19
+      ]
+    ],
+    "assignments": 64,
+    "optimal_cost": 32,
+    "optimum_count": 1,
+    "exact_example": {
+      "A": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "B": [
+        "1",
+        "2"
+      ]
+    },
+    "greedy_cost": 32,
+    "uniform": {
+      "expected_cost": 60.9375,
+      "single_shot_optimal_probability": 0.015625,
+      "trials_hitting_optimum": 8,
+      "mean_best_cost": 33.3,
+      "best_cost_by_seed": [
+        33,
+        33,
+        32,
+        35,
+        33,
+        32,
+        33,
+        32,
+        39,
+        32,
+        33,
+        32,
+        32,
+        33,
+        33,
+        32,
+        35,
+        32,
+        35,
+        35
+      ]
+    },
+    "qaoa": {
+      "expected_cost": 48.29686753012076,
+      "single_shot_optimal_probability": 0.11895430543256079,
+      "trials_hitting_optimum": 20,
+      "mean_best_cost": 32.0,
+      "best_cost_by_seed": [
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ]
+    },
+    "theta": {
+      "gamma": 21.991148575128552,
+      "beta": 0.6283185307179586
+    },
+    "shots_per_trial": 64,
+    "seeds": 20,
+    "circuit_evaluations": 441
+  },
+  "warehouse_nav2_map": {
+    "jobs": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "costs": [
+      [
+        27,
+        51,
+        83,
+        167,
+        145,
+        119
+      ],
+      [
+        165,
+        141,
+        109,
+        25,
+        59,
+        101
+      ]
+    ],
+    "assignments": 64,
+    "optimal_cost": 185,
+    "optimum_count": 1,
+    "exact_example": {
+      "A": [
+        "1",
+        "2",
+        "3"
+      ],
+      "B": [
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "greedy_cost": 185,
+    "uniform": {
+      "expected_cost": 393.125,
+      "single_shot_optimal_probability": 0.015625,
+      "trials_hitting_optimum": 11,
+      "mean_best_cost": 195.5,
+      "best_cost_by_seed": [
+        197,
+        185,
+        185,
+        185,
+        185,
+        235,
+        185,
+        185,
+        185,
+        185,
+        229,
+        197,
+        197,
+        197,
+        197,
+        185,
+        197,
+        185,
+        229,
+        185
+      ]
+    },
+    "qaoa": {
+      "expected_cost": 260.43496986058716,
+      "single_shot_optimal_probability": 0.33444384539679023,
+      "trials_hitting_optimum": 20,
+      "mean_best_cost": 185.0,
+      "best_cost_by_seed": [
+        185,
+        185,
+        185,
+        185,
+        185,
+        185,
+        185,
+        185,
+        185,
+        185,
+        185,
+        185,
+        185,
+        185,
+        185,
+        185,
+        185,
+        185,
+        185,
+        185
+      ]
+    },
+    "theta": {
+      "gamma": 18.84955592153876,
+      "beta": 0.7853981633974483
+    },
+    "shots_per_trial": 64,
+    "seeds": 20,
+    "circuit_evaluations": 441
+  }
+}

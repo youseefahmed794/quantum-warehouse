@@ -1,0 +1,13 @@
+test_analytic_one_qubit_interference (test_quantum_warehouse.WarehouseTest.test_analytic_one_qubit_interference) ... ok
+test_assignment_bits_and_loads (test_quantum_warehouse.WarehouseTest.test_assignment_bits_and_loads) ... ok
+test_cli_reproducible_report (test_quantum_warehouse.WarehouseTest.test_cli_reproducible_report) ... ok
+test_fixture_exact_optimum_and_heuristic_gap (test_quantum_warehouse.WarehouseTest.test_fixture_exact_optimum_and_heuristic_gap) ... ok
+test_no_mixer_or_cost_is_uniform (test_quantum_warehouse.WarehouseTest.test_no_mixer_or_cost_is_uniform) ... ok
+test_obstacle_aware_bfs_and_handling (test_quantum_warehouse.WarehouseTest.test_obstacle_aware_bfs_and_handling) ... ok
+test_two_qubit_tensor_factorization (test_quantum_warehouse.WarehouseTest.test_two_qubit_tensor_factorization) ... ok
+test_unreachable_and_duplicate_inputs (test_quantum_warehouse.WarehouseTest.test_unreachable_and_duplicate_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.508s
+
+OK

@@ -1,0 +1,6 @@
+scenario,jobs,exact_cost,greedy_cost,uniform_p_optimal,qaoa_p_optimal,uniform_hits,qaoa_hits,shots,seeds
+open_aisles,6,25,25,0.01562,0.32396,12,20,64,20
+split_with_crossing,6,19,19,0.01562,0.85323,16,20,64,20
+clustered_left,6,23,27,0.01562,0.09875,16,20,64,20
+detour_corridor,6,32,32,0.01562,0.11895,8,20,64,20
+warehouse_nav2_map,6,185,185,0.01562,0.33444,11,20,64,20

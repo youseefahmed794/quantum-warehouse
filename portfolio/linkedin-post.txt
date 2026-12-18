@@ -1,0 +1,9 @@
+Can a quantum circuit help decide which warehouse robot gets each job?
+
+I explored that question with Quantum Warehouse, a small benchmark for assigning six jobs to two mobile robots. I compared exact search, a greedy dispatcher, and simulated QAOA on five layouts, including an offline grid derived from my ROS 2/Nav2 warehouse map.
+
+In the clustered layout, the greedy assignment finished in 27 time units; exact search found a 23-unit solution, and simulated QAOA sampled it too. That is not a quantum speedup: exact search only had 64 candidates.
+
+I also exported a three-qubit OpenQASM circuit and cross-checked its output in Qiskit against the independent Python simulator. This is simulation evidence, not a physical QPU run.
+
+The part I find most useful for robotics: separate fleet-level assignment from navigation. Each robot should still handle motion and obstacle avoidance locally.

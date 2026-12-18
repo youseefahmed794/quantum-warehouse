@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quantum Warehouse | Youseef Robotics</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1222;--panel:#142139;--accent:#9cf4dc;--text:#f1f5ff;--muted:#b8c8dd}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}main{max-width:56rem;margin:auto;padding:clamp(1rem,5vw,3.5rem)}a{color:var(--accent)}h1{font-size:clamp(2.3rem,8vw,4.5rem);line-height:1.06;margin:.4em 0 .25em}h2{line-height:1.25}.eyebrow,.label{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.07em}.muted{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(12rem,100%),1fr));gap:1rem;margin:1.5rem 0}.card{padding:1rem 1.2rem;border-radius:1rem;background:var(--panel)}.value{display:block;font-size:1.8rem;font-weight:800}.rule{border-left:4px solid var(--accent);padding:.5rem 1rem;background:var(--panel)}img{width:100%;height:auto;border-radius:1rem}footer{margin-top:3rem;color:var(--muted)}
+</style>
+<main>
+<a href="https://youseefrobotics.youseefahmed794.workers.dev/hire/">Robotics portfolio</a>
+<p class="eyebrow">ROBOTICS · OPTIMIZATION · CPU SIMULATION</p>
+<h1>Quantum Warehouse</h1>
+<p>Two robots, six delivery jobs, one question: how should we split the jobs so the last robot finishes sooner?</p>
+<div class="cards">
+<div class="card"><span class="value">5</span> benchmark layouts</div>
+<div class="card"><span class="value">64</span> candidate assignments per layout</div>
+<div class="card"><span class="value">3 qubits</span> in the exported demonstration circuit</div>
+</div>
+<h2>Navigation and assignment are separate</h2>
+<p>The fleet planner decides which robot handles each job. A robot would still navigate locally with ROS 2/Nav2. The comparison covers four synthetic layouts and one offline grid derived from an existing Nav2 map; it does not command a robot.</p>
+<img src="warehouse.svg" alt="Offline occupancy grid with two robot depots and six marked jobs">
+<h2>What the comparison showed</h2>
+<p>On the clustered layout, greedy assignment took 27 time units and the exact solution took 23. Simulated QAOA also sampled that optimum. On the map-derived case, both greedy and exact reached 185.</p>
+<p class="rule"><strong>No quantum speedup is claimed.</strong> Exact search guarantees the best answer after only 64 evaluations here. The quantum circuit was verified in ideal CPU simulation, not executed on a physical QPU.</p>
+<footer>Youseef Robotics · Reproducible simulation case study</footer>
+</main>
+</html>

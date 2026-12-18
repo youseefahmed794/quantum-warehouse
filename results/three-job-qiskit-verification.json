@@ -1,0 +1,40 @@
+{
+  "jobs": [
+    "1",
+    "2",
+    "3"
+  ],
+  "scope": "three-qubit ideal CPU verification only",
+  "objective_by_bitstring": {
+    "000": 161,
+    "001": 165,
+    "010": 141,
+    "011": 306,
+    "100": 109,
+    "101": 274,
+    "110": 250,
+    "111": 415
+  },
+  "max_abs_probability_difference_qiskit": 2.7755575615628914e-16,
+  "max_abs_probability_difference_qasm_roundtrip": 1.1102230246251565e-16,
+  "generic_basis_gate_counts": {
+    "u3": 15,
+    "cx": 7,
+    "measure": 3,
+    "barrier": 1
+  },
+  "ideal_probabilities_by_bitstring": {
+    "000": 0.33634686650503626,
+    "001": 0.18184099913485888,
+    "010": 0.19939267107328165,
+    "011": 0.012823976370836949,
+    "100": 0.25810368600897426,
+    "101": 0.004181373394731825,
+    "110": 0.00032720657792424863,
+    "111": 0.006983220934355941
+  },
+  "gamma": 4.71238898038469,
+  "beta": 2.670353755551324,
+  "expected_cost": 148.45295017274486,
+  "physical_qpu_execution": false
+}
