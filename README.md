@@ -72,6 +72,8 @@ coarse tile containing a non-free pixel (including unknown space), then uses
 4-neighbor BFS on 0.5 m tiles. Task handling adds one time unit per job. This
 is not live Nav2 planning, collision checking, or a physical run.
 
+> **Hardware update (December 2026):** The three-job circuit later ran on IonQ Forte Enterprise. The known optimum appeared in 30 of 128 shots (23.44%), vs. 25.81% in ideal simulation. [Read the hardware report and reproduce the analysis](results/hardware-ionq-2026-12/). The six-job benchmark remains simulation-only.
+
 The hardware-sized proof uses the **first three** jobs from that map. Qiskit
 Statevector, our separate simulator, and the transpiled/OpenQASM round-trip
 agree to floating-point precision. The export uses seven CX gates in the
