@@ -1,6 +1,6 @@
 # Quantum Warehouse: two-robot task allocation
 
-Private working project. On a small warehouse grid, allocate six jobs between
+Reproducible simulation study. On a small warehouse grid, allocate six jobs between
 two robots so that the last robot finishes as early as possible. This is a
 simulated decision-maker, **not** a quantum navigation controller.
 
@@ -95,3 +95,7 @@ paid plan, or physical job is created by this repository.
 
 The next robotics step is a read-only live Nav2 route-cost export, then a
 comparison against a stronger classical solver under equal compute budgets.
+
+## License
+
+MIT; see [LICENSE](LICENSE).
