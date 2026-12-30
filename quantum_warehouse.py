@@ -1,9 +1,11 @@
 """Compare warehouse task assignment baselines and simulated QAOA on two AMRs."""
 import argparse
 from collections import deque
+from collections.abc import Mapping
 import csv
 import json
 import math
+from numbers import Integral, Real
 from pathlib import Path
 import random
 
@@ -43,15 +45,41 @@ def load_costs(layout):
     return tasks, costs
 
 
+def _validated_costs(costs):
+    """Two equally sized, non-empty rows of finite non-negative travel costs."""
+    try:
+        a, b = costs
+        if any(isinstance(row, (str, bytes, Mapping))
+               or not hasattr(row, "__getitem__") for row in (a, b)):
+            raise ValueError
+        count = len(a)
+        if not count or len(b) != count:
+            raise ValueError
+    except (TypeError, ValueError):
+        raise ValueError("costs must contain two non-empty rows of equal length") from None
+    for row in (a, b):
+        for value in row:
+            if (isinstance(value, bool) or not isinstance(value, Real)
+                    or value < 0
+                    or (not isinstance(value, Integral) and not math.isfinite(value))):
+                raise ValueError("job costs must be finite non-negative real numbers")
+    return a, b
+
+
 def loads(costs, mask):
-    a, b = costs
+    """Decode exactly one assignment bit per job; reject malformed candidates."""
+    a, b = _validated_costs(costs)
+    if (isinstance(mask, bool) or not isinstance(mask, Integral)
+            or not 0 <= mask < (1 << len(a))):
+        raise ValueError("mask must be an integer assignment in [0, 2^jobs)")
+    mask = int(mask)
     return (sum(v for i, v in enumerate(a) if not mask >> i & 1),
             sum(v for i, v in enumerate(b) if mask >> i & 1))
 
 
 def greedy(costs):
     """Longest easy jobs first, assign to robot with cheaper projected finish."""
-    a, b = costs
+    a, b = _validated_costs(costs)
     la = lb = mask = 0
     for i in sorted(range(len(a)), key=lambda i: (-min(a[i],b[i]), i)):
         if la+a[i] <= lb+b[i]:
