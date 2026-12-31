@@ -21,6 +21,39 @@ class WarehouseTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 load_costs(bad)
 
+    def test_layout_type_contract(self):
+        # A single string or a list of character arrays silently used to be
+        # interpreted as a different map than the documented JSON schema.
+        malformed = ("AB1", [["A", "B", "1"]], {"A": ".", "B": ".", "1": "."},
+                     None, [], [""], ["AB1", None], ["AB1", 42], 42, True)
+        for layout in malformed:
+            with self.subTest(layout=layout):
+                with self.assertRaises(ValueError):
+                    load_costs(layout)
+        self.assertEqual(load_costs(("AB1",)), load_costs(["AB1"]))
+
+    def test_cli_rejects_duplicate_scenario_keys_and_malformed_rows(self):
+        invalid = [
+            ('{"same":["AB1"],"same":["A1B"]}', "duplicate JSON key"),
+            ('{"characters":[["A","B","1"]]}', "row strings"),
+            ('{"not_a_map":"AB1"}', "row strings"),
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for i, (raw, expected) in enumerate(invalid):
+                with self.subTest(raw=raw):
+                    scenario = root / f"bad-{i}.json"
+                    output = root / f"out-{i}"
+                    scenario.write_text(raw, encoding="utf-8")
+                    result = subprocess.run(
+                        [sys.executable, str(HERE / "quantum_warehouse.py"),
+                         "--scenarios", str(scenario), "--out", str(output),
+                         "--shots", "1", "--seeds", "1", "--grid", "2"],
+                        capture_output=True, text=True)
+                    self.assertEqual(result.returncode, 2)
+                    self.assertIn(expected, result.stderr)
+                    self.assertFalse(output.exists())
+
     def test_assignment_bits_and_loads(self):
         self.assertEqual(loads([[2,9],[7,3]], 0b10), (2,3))
         self.assertEqual(loads([[2,9],[7,3]], 0b01), (9,7))
