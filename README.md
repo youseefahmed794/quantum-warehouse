@@ -1,6 +1,6 @@
 # Quantum Warehouse: two-robot task allocation
 
-Private working project. On a small warehouse grid, allocate six jobs between
+Public research prototype. On a small warehouse grid, allocate six jobs between
 two robots so that the last robot finishes as early as possible. This is a
 simulated decision-maker, **not** a quantum navigation controller.
 
@@ -38,6 +38,8 @@ before benchmark reports are written.
   QAOA have equal draw counts, but not equal setup cost.
 
 ## Verified initial results
+
+Recorded main software verification (2026-12-31): [GitHub Actions run 52983294261](https://github.com/youseefahmed794/quantum-warehouse/actions/runs/52983294261) passed 15 unit tests, the CPU Qiskit proof and the benchmark CLI. This is the six-job offline/classical-simulator workflow; the distinct three-job hardware evidence is described separately below. No practical or timing advantage or live robot deployment is established.
 
 Four synthetic maps and one offline map-derived scenario. The following are costs in grid time units and empirical
 counts of 64-shot trials sampling an optimum (out of 20).
@@ -81,7 +83,7 @@ The hardware-sized proof uses the **first three** jobs from that map. Qiskit
 Statevector, our separate simulator, and the transpiled/OpenQASM round-trip
 agree to floating-point precision. The export uses seven CX gates in the
 generic three-qubit line; a real backend must transpile it to its own ISA.
-`physical_qpu_execution` is false in the included report.
+`physical_qpu_execution` is false in the CPU proof report. This is a separate artifact from the archived IonQ experiment linked above; CI did not submit a new hardware job.
 
 ```bash
 python3 -m pip install -r requirements-qiskit.txt
