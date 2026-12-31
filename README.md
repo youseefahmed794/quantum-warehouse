@@ -11,7 +11,10 @@ python3 quantum_warehouse.py --out results
 
 Python 3.10+ standard library only. No ROS installation, GPU, quantum account or
 network access is needed. Each map is editable in `scenarios.json`. A and B mark
-the two depots, numbers mark jobs, and # marks obstacles.
+the two depots, numbers mark jobs, and # marks obstacles. The scenario file is a
+JSON object with unique scenario names; each layout is a non-empty array of
+non-empty, equally sized row strings. Invalid layouts and duplicate keys fail
+before benchmark reports are written.
 
 ## How to read it
 
